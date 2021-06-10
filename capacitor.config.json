@@ -1,0 +1,6 @@
+{
+	"appId": "io.ionic.starter",
+	"appName": "quitanda",
+	"webDir": "www",
+	"bundledWebRuntime": false
+}
